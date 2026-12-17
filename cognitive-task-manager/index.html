@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cognitive Task Manager</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Cognitive Task Manager</h1>
+
+  <form id="form" class="box row">
+    <input id="title" placeholder="What needs doing?" aria-label="Task" required>
+    <select id="load" aria-label="Mental effort">
+      <option value="1">Low effort</option>
+      <option value="2" selected>Medium effort</option>
+      <option value="3">High effort</option>
+    </select>
+    <select id="priority" aria-label="Priority">
+      <option value="1">Low priority</option>
+      <option value="2" selected>Medium priority</option>
+      <option value="3">High priority</option>
+    </select>
+    <input id="due" type="date" aria-label="Due date">
+    <button class="primary">Add task</button>
+  </form>
+
+  <h2>How is your energy now?</h2>
+  <div class="box">
+    <select id="energy" aria-label="Energy level">
+      <option value="1">Low</option>
+      <option value="2" selected>Medium</option>
+      <option value="3">High</option>
+    </select>
+    <p id="suggest" aria-live="polite"></p>
+  </div>
+
+  <h2 id="count">Tasks</h2>
+  <ul id="list"></ul>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
